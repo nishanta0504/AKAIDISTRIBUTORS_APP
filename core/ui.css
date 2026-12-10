@@ -1,0 +1,129 @@
+/* AKAI Hub — night-blue glass (hub + admin console).
+   Deep navy field, glossy blue orbs and one amber light. Frosted glass bars and panels on the
+   navy; bright frosted plates for forms. DM Sans for everything. */
+@font-face{font-family:"DM Sans";src:url("../fonts/DMSans-var.woff") format("woff");font-weight:300 800;font-style:normal;font-display:swap}
+
+:root{
+  --navy-0:#050b26; --navy-1:#0a1745; --navy-2:#12297a; --navy-3:#1d3fa8;
+  --blue:#3d6bff; --blue-dk:#2348c9; --sky:#6f9bff;
+  --amber:#ffb547; --amber-2:#ffd27a; --amber-3:#ff9a2e; --amber-ink:#2b1700;
+  --mint:#45d6a0; --mint-dk:#0f7a52; --coral:#ff8a6b; --coral-dk:#b93a22; --ice:#dfe6ff;
+  --text:#f2f5ff; --text-2:#c3cdef; --text-3:#9aa8d6;
+  --ink:#0d1533; --ink-2:#384265; --ink-3:#5a6488;
+  --line:rgba(255,255,255,.14); --line-2:rgba(255,255,255,.22); --line-l:#dde3f1;
+  --glass:linear-gradient(150deg,rgba(255,255,255,.13),rgba(255,255,255,.05));
+  --glass-solid:rgba(16,32,96,.72);
+  --plate:rgba(255,255,255,.96);
+  --danger:#b93a22;
+  --font:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --r:18px; --r-md:14px; --r-sm:10px;
+  --shadow:0 24px 48px -24px rgba(2,6,30,.85),0 2px 6px rgba(2,6,30,.25);
+  --hi:inset 0 1px 0 rgba(255,255,255,.22);
+  /* legacy names still used by the admin console */
+  --enamel:var(--blue); --enamel-dk:var(--navy-2); --enamel-xdk:var(--navy-1);
+  --yellow:var(--amber); --yellow-dk:#d98a1c; --green:var(--mint-dk); --green-dk:#0a5a3c; --vermilion:var(--coral-dk);
+  --zinc:#eef1f8; --zinc-2:#dde3f1; --zinc-3:#c3cbe0; --paper:#fff;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html,body{height:100%}
+html{-webkit-text-size-adjust:100%;scrollbar-color:rgba(255,255,255,.22) transparent;background:var(--navy-0)}
+body{font:400 15px/1.5 var(--font);color:var(--text);background:transparent;-webkit-tap-highlight-color:transparent;-webkit-font-smoothing:antialiased;caret-color:var(--amber);overscroll-behavior-y:none}
+::selection{background:var(--amber);color:var(--amber-ink)}
+::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-thumb{background:rgba(255,255,255,.2);border-radius:10px;border:2px solid transparent;background-clip:padding-box}::-webkit-scrollbar-track{background:transparent}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation;background:none;border:0}
+a{color:var(--sky);text-underline-offset:3px}
+[hidden]{display:none!important}
+.ic{flex:none;display:block}
+:focus-visible{outline:2.5px solid var(--amber);outline-offset:2px;border-radius:10px}
+.num{font-variant-numeric:tabular-nums lining-nums}
+
+/* ── the scene behind every screen: navy field, glossy orbs, one amber light ── */
+.scene{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;
+  background:radial-gradient(120% 90% at 70% 0%,#1a3591 0%,#0d1d5c 38%,#071235 70%,#050b26 100%)}
+.scene::before{content:"";position:absolute;width:62vmax;height:62vmax;right:-18vmax;top:-22vmax;border-radius:50%;
+  background:radial-gradient(circle at 50% 50%,rgba(255,196,96,.5),rgba(255,150,40,.18) 38%,rgba(255,150,40,0) 66%)}
+.scene::after{content:"";position:absolute;width:80vmax;height:80vmax;left:-30vmax;bottom:-42vmax;border-radius:50%;
+  background:radial-gradient(circle,rgba(61,107,255,.38),rgba(61,107,255,0) 65%)}
+.scene .orb{opacity:.85}
+.orb{position:absolute;border-radius:50%;
+  background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.55) 0 4%,rgba(140,170,255,.35) 12%,#2a4bb8 38%,#102266 70%,#08123d 100%);
+  box-shadow:inset -6px -10px 24px rgba(0,0,0,.45),0 30px 60px -20px rgba(0,0,0,.6)}
+.orb.amber{background:radial-gradient(circle at 34% 30%,#fff6d8 0 6%,#ffd27a 22%,#ffab3d 48%,#d96a12 78%,#8a3a06 100%);
+  box-shadow:inset -8px -12px 26px rgba(0,0,0,.32)}
+.sunglow{position:absolute;border-radius:50%;pointer-events:none;background:radial-gradient(circle,rgba(255,170,60,.42) 0%,rgba(255,150,40,.16) 38%,rgba(255,150,40,0) 68%)}
+
+/* ── surfaces ── */
+.glass{background:var(--glass);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--hi),var(--shadow)}
+.glass-bar{background:rgba(10,22,70,.55);border-bottom:1px solid var(--line);box-shadow:var(--hi)}
+@supports ((backdrop-filter:blur(2px)) or (-webkit-backdrop-filter:blur(2px))){
+  .glass-bar,.blur{-webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%)}
+  .glass-bar{background:rgba(10,22,70,.42)}
+  .glass{-webkit-backdrop-filter:blur(16px) saturate(140%);backdrop-filter:blur(16px) saturate(140%)}
+}
+@media (max-width:760px){
+  .glass{background:linear-gradient(150deg,rgba(40,62,150,.72),rgba(18,36,104,.78));-webkit-backdrop-filter:none;backdrop-filter:none}
+}
+/* bright frosted plate: where people type and read tables */
+.panel{position:relative;background:var(--plate);color:var(--ink);border:1px solid rgba(255,255,255,.7);border-radius:var(--r);
+  box-shadow:0 1px 0 #fff inset,0 24px 48px -26px rgba(2,6,30,.75),0 2px 6px rgba(2,6,30,.18)}
+.enamel{background:rgba(10,22,70,.55);color:var(--text)}
+
+/* ── brand mark: the AD orb ── */
+.roundel{width:44px;height:44px;flex:none;border-radius:50%;display:grid;place-items:center;font:700 16px/1 var(--font);letter-spacing:.02em;color:var(--amber-ink);text-decoration:none;
+  background:radial-gradient(circle at 34% 28%,#fff6dc 0 8%,var(--amber-2) 26%,var(--amber) 52%,#d9831c 86%);
+  box-shadow:inset 0 -4px 8px rgba(0,0,0,.2),0 8px 18px -6px rgba(2,6,30,.7)}
+.sign{font-family:var(--font);font-weight:700;letter-spacing:-.02em;line-height:1.1;color:var(--text)}
+
+/* ── buttons ── */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 18px;border-radius:12px;font-weight:600;font-size:15px;white-space:nowrap;text-decoration:none;
+  transition:transform .15s cubic-bezier(.2,.8,.2,1),box-shadow .2s,background-color .2s,border-color .2s,filter .2s}
+.btn:active{transform:translateY(1px) scale(.99)}
+.btn:disabled{opacity:.55;cursor:not-allowed;transform:none}
+.btn-yellow,.btn-amber{color:var(--amber-ink);background:linear-gradient(180deg,#ffd27a,#ffb547 55%,#f59d2a);border:1px solid rgba(255,214,150,.75);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.65),inset 0 -2px 5px rgba(0,0,0,.14),0 12px 24px -12px rgba(2,6,30,.9),0 2px 4px rgba(2,6,30,.3)}
+.btn-yellow:hover,.btn-amber:hover{filter:brightness(1.05)}
+.btn-enamel,.btn-blue{color:#fff;background:linear-gradient(180deg,#3a64ec,#2a56e6 55%,#1f47cf);border:1px solid rgba(160,185,255,.55);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.3),inset 0 -2px 5px rgba(5,20,90,.3),0 12px 24px -12px rgba(2,6,30,.9),0 2px 4px rgba(2,6,30,.3)}
+.btn-enamel:hover,.btn-blue:hover{filter:brightness(1.06)}
+.btn-plain{color:var(--ink);background:#fff;border:1px solid var(--zinc-3);box-shadow:0 1px 2px rgba(13,21,51,.1)}
+.btn-plain:hover{border-color:#a9b4d2;background:#f8faff}
+.btn-onblue,.btn-glass{color:var(--text);background:rgba(255,255,255,.08);border:1px solid var(--line-2);box-shadow:var(--hi)}
+.btn-onblue:hover,.btn-glass:hover{background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.35)}
+.btn-danger{color:var(--danger);background:#fff;border:1px solid #f1c3b8;box-shadow:0 1px 2px rgba(185,58,34,.12)}
+.btn-danger:hover{background:#fff6f3}
+.btn-sm{min-height:38px;padding:0 13px;font-size:14px;border-radius:10px}
+.icon-btn{width:46px;padding:0}
+.btn-sm.icon-btn{width:38px}
+
+/* ── status lamp: a small glossy LED ── */
+.lamp{width:11px;height:11px;border-radius:50%;flex:none;background:radial-gradient(circle at 35% 30%,#e9fff6 0 18%,var(--mint) 45%,#0f8a5c);box-shadow:0 0 0 2px rgba(255,255,255,.14)}
+.lamp.off{background:radial-gradient(circle at 35% 30%,#fff0ea 0 18%,var(--coral) 45%,#c2412a);box-shadow:0 0 0 2px rgba(255,255,255,.14)}
+.lamp.wait{background:radial-gradient(circle at 35% 30%,#fff8e2 0 18%,var(--amber) 45%,#d98a1c);box-shadow:0 0 0 2px rgba(255,255,255,.14)}
+
+/* ── fields (on bright plates) ── */
+.field{display:block}
+.field>span{display:block;font-size:13.5px;font-weight:600;color:var(--ink-2);margin-bottom:6px}
+.input,.select,.textarea{width:100%;min-height:48px;padding:10px 14px;border-radius:12px;border:1.5px solid var(--zinc-3);background:#fff;font-size:16px;color:var(--ink);
+  transition:border-color .15s,box-shadow .15s}
+.textarea{min-height:130px;resize:vertical;line-height:1.45}
+.input::placeholder,.textarea::placeholder{color:#6a7396}
+.input:focus,.select:focus,.textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px rgba(61,107,255,.22)}
+.select{appearance:none;-webkit-appearance:none;padding-right:38px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%230d1533' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 14px center}
+
+/* ── chips ── */
+.chip{display:inline-flex;align-items:center;gap:8px;min-height:32px;padding:0 12px;border-radius:999px;font-size:13.5px;font-weight:600;white-space:nowrap;background:#fff;border:1px solid var(--zinc-2);color:var(--ink-2)}
+
+/* ── group orbs: a glossy chip for each section group ── */
+.gorb{flex:none;width:42px;height:42px;border-radius:13px;display:grid;place-items:center;color:var(--ink);
+  background:radial-gradient(130% 120% at 30% 18%,rgba(255,255,255,.85) 0 7%,rgba(255,255,255,0) 34%),linear-gradient(160deg,var(--g1),var(--g2));
+  box-shadow:inset 0 -3px 8px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.6),0 10px 18px -10px rgba(2,6,30,.85)}
+.g-sales{--g1:#ffd27a;--g2:#f59d2a;--gc:var(--amber)}
+.g-match{--g1:#9dbbff;--g2:#3d6bff;--gc:var(--sky)}
+.g-service{--g1:#8ff0c8;--g2:#1fae78;--gc:var(--mint)}
+.g-perf{--g1:#ffc0ae;--g2:#f0684a;--gc:var(--coral)}
+.g-tools{--g1:#ffffff;--g2:#c9d4f7;--gc:var(--ice)}
+
+.empty{color:var(--text-3);font-size:14.5px;padding:12px 2px;line-height:1.5}
+.panel .empty{color:var(--ink-3)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
