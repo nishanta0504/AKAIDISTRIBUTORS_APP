@@ -80,6 +80,7 @@ self.AKAI_CONFIG = {
      Stored only as fingerprints. Make new lines in Admin console →
      Access codes → "Code line for config.js". */
   CODES: [
+    { hash:"3985c32a987d4479c167368219c1e38ea5ff1219d8116bc4ffd6804cddffbd35", name:"User", role:"sales" },
     { hash:"06e261083f6a789f123de0f94c0a038a98dccef0058e6620876ec7f0dd1f2bf1", name:"Owner", role:"admin" }
   ],
 
