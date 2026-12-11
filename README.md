@@ -1,4 +1,4 @@
-# AKAI DISTRIBUTORS app 4.0 (Titan watches)
+# AKAI DISTRIBUTORS app 5.0 (Titan watches)
 
 One installable app for phones and computers, with **13 sections**. Each inner page of your old websites is its own section, with its own link. Who sees what depends on who signs in:
 
@@ -12,26 +12,26 @@ One installable app for phones and computers, with **13 sections**. Each inner p
 
 The section logic is your original code. All data goes to the **same Google Sheets through the same Apps Scripts**, so your old websites keep working as a fallback.
 
-## What changed in 4.0
+## What changed in 5.0
 
-* **Sign-in in two steps.** First the common access code (one for dealers, one for sales, one for office, one for admin). Then, once only, the person creates an account with name, phone number, their own code and a password. It is checked against the **People** tab of your HUB sheet, and the account, password included, is written to the **Accounts** tab. After signing out, they sign in again with the code, then phone number and password. Admins use the admin code, then the name and password from the **Admins** tab.
-* **Account panel** (Account tab on phones, name button on computers): details, *Change password* (old password, then new) and *Sign out*.
-* **Home for each person:** a greeting and their name, their sections in the order above, no search box.
-  * Salesmen also get *Pick up where you left off*, *Waiting to send* and *Sent to Google Sheets* (today only; it starts fresh every day).
-  * Office and admin get the two send lists.
-  * Everyone gets the online status and **Get the app** (how to install on that phone or computer).
-* **Filled in automatically:**
-  * Dealer's *My target*: their dealer code, already searched.
-  * Salesman's *Sales* and *Product showcase*: their name as Sales Officer.
-  * Salesman's *Target vs achievement*: their name, already searched.
-  * Salesman's *My target*: their SO code, already searched.
-  * ABM target: the ABM's name, already searched.
-* **New names:** Challan entry is now **Sales**; Challan confirm is now **Confirmation**.
-* **New look:** rose gold on cream, taken from the black ceramic watch with rose-gold markers.
-  * The opening shows your watch photo turning in 3D inside rose-gold rings, then **AKAI DISTRIBUTORS** and **Authorised dealer** with your AD logo.
-  * Headings use Crimson Text and everything else DM Sans. Both fonts are inside the app, so they work offline.
-  * Bills have an espresso header with the rose-gold AD logo and the same fields in the same order.
-* **App name:** installs as **AKAI DISTRIBUTORS**, with the AD logo as its icon.
+* **New look** in soft sage and white:
+  * white rounded cards and one green for actions and status;
+  * small coloured icons, list rows with arrows, and a bottom tab bar on phones;
+  * DM Sans throughout.
+* **Opening:** a white card with an animated watch (a 6-second loop, 55 KB), **AKAI DISTRIBUTORS** and **Authorised dealer**. After 2 seconds the sign-in form opens under it.
+* **Home:**
+  * "Good morning" or similar, then the person's name and their initials in a circle. The circle's dot shows online or offline, and tapping it opens the account.
+  * A green status card: last sync time with *Sync now* for staff, or today's date with *Refresh* for dealers and the ABM.
+  * Their sections as a list, then the send lists (staff only), and *Get the app*.
+* **No more autofill for salesmen:** Sales, Product showcase, Target vs achievement and My target open empty, so they choose or type themselves. Dealers still get their code in My target, and the ABM still gets their name in ABM target.
+* **Sign-in fix:** the cursor no longer jumps back to the first field while someone is typing the password.
+
+Everything from 4.0 stays:
+* the two-step sign-in (common code, then the person's own account in the HUB sheet);
+* the account panel with *Change password* and *Sign out*;
+* the role homes and section order;
+* the new names *Sales* and *Confirmation*;
+* offline saving and sync.
 
 ---
 
@@ -58,7 +58,7 @@ Until the HUB link is set, the app works the old way: your owner code alone sign
 3. Check before moving on: the repository's front page lists `index.html` and the `core` folder side by side, not inside another folder.
 4. Go to **Settings → Pages**, set Branch `main` and folder `/ (root)`, then click Save. The first time, the link is ready in 1 to 2 minutes.
 
-`VERSION` in `config.js` is 4.0.0, so phones that already have the app show "A new version of the app is ready" with an *Update now* button.
+`VERSION` in `config.js` is 5.0.0, so phones that already have the app show "A new version of the app is ready" with an *Update now* button.
 
 ## 3. Admin console
 
@@ -95,6 +95,5 @@ Until the HUB link is set, the app works the old way: your owner code alone sign
 * Passwords are visible in the **Accounts** and **Admins** tabs, as you asked. Don't share the HUB sheet, and ask people not to reuse a banking or email password.
 * Your Apps Script links are open to anyone who has the link, just as with the old websites. The sign-in protects the app.
 * *My service status* looks up by **SRF number**, so it can't open with the dealer code filled in. If your service sheet script can search by dealer code, that can be added.
-* A salesman's *My target* searches the target sheet with their **SO code**. If that sheet only lists dealer codes, their *Target vs achievement* is the right view, and it already opens with their name.
 * A challan made offline shows "Delivery No: PENDING (offline)". The real number appears in *Sent to Google Sheets* after it syncs.
-* Fonts: DM Sans and Crimson Text are free fonts under the SIL Open Font License; the licence files are in the `fonts` folder.
+* Font: DM Sans is a free font under the SIL Open Font License; the licence file is in the `fonts` folder.

@@ -12,8 +12,8 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 <style>
 :root{
-  --navy:#2b1f1d;--navy2:#3d2c29;--blue:#8a4f44;--blue2:#a5665a;
-  --accent:#a5665a;--green:#276b4d;--red:#ab3b30;--orange:#85510a;
+  --navy:#2d2f2e;--navy2:#3a3f3c;--blue:#477f4a;--blue2:#477f4a;
+  --accent:#477f4a;--green:#276b4d;--red:#ab3b30;--orange:#85510a;
   --border:#c3cbe0;--text:#0d1533;--muted:#5a6488;
   --shadow:0 4px 24px rgba(13,27,62,.10);--r:14px;--rs:8px;
 }
@@ -23,7 +23,7 @@ body{font-family:'DM Sans',sans-serif;background:linear-gradient(135deg,#e8eeff 
 
 /* ════ HEADER ════ */
 .header{background:linear-gradient(120deg,var(--navy),var(--navy2));padding:12px 14px 10px;display:flex;align-items:center;gap:10px;box-shadow:0 4px 20px rgba(20,23,31,.25);position:sticky;top:0;z-index:200;min-height:56px}
-.header-logo{width:38px;height:38px;min-width:38px;background:var(--accent);border-radius:8px;display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-weight:800;font-size:13px;color:var(--navy);flex-shrink:0}
+.header-logo{width:38px;height:38px;min-width:38px;background:var(--accent);border-radius:8px;display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-weight:800;font-size:13px;color:#fff;flex-shrink:0}
 .header-text{flex:1;min-width:0}
 .header-text h1{font-family:'Syne',sans-serif;font-size:15px;font-weight:800;color:#fff;letter-spacing:.3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .header-text p{font-size:12px;color:rgba(255,255,255,.5);letter-spacing:.6px;text-transform:uppercase;margin-top:1px}
@@ -57,7 +57,7 @@ body{font-family:'DM Sans',sans-serif;background:linear-gradient(135deg,#e8eeff 
 .step{display:flex;align-items:center;gap:6px;cursor:pointer}
 .step-num{width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-size:12px;font-weight:700;border:2px solid var(--border);color:var(--muted);background:#fff;transition:.25s;flex-shrink:0}
 .step-label{font-size:12px;color:var(--muted);font-weight:500;transition:.25s;white-space:nowrap}
-.step.active .step-num{background:var(--accent);border-color:var(--accent);color:var(--navy)}
+.step.active .step-num{background:var(--accent);border-color:var(--accent);color:#fff}
 .step.active .step-label{color:var(--text)}
 .step.done .step-num{background:var(--green);border-color:var(--green);color:#fff}
 .step.done .step-label{color:var(--text)}
@@ -90,7 +90,7 @@ select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/
 .btn:active{transform:scale(.96)}
 .btn:disabled{opacity:.5;cursor:not-allowed}
 .btn-primary{background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;box-shadow:0 2px 4px -1px rgba(20,23,31,.3)}
-.btn-accent{background:linear-gradient(180deg,#ffe07a,var(--accent));color:var(--navy);box-shadow:0 2px 4px -1px rgba(20,23,31,.3)}
+.btn-accent{background:var(--accent);color:#fff;box-shadow:0 2px 4px -1px rgba(20,23,31,.3)}
 .btn-accent2{background:linear-gradient(135deg,#2a56e6,#1d40b8);color:#fff;box-shadow:0 2px 4px -1px rgba(20,23,31,.3)}
 .btn-success{background:linear-gradient(135deg,#0a5a36,var(--green));color:#fff;box-shadow:0 2px 4px -1px rgba(20,23,31,.3)}
 .btn-outline{background:transparent;border:1.5px solid var(--border);color:var(--text)}
@@ -122,12 +122,12 @@ select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/
   linear-gradient(to bottom,rgba(0,0,0,.55) 0%,transparent 25%,transparent 75%,rgba(0,0,0,.55) 100%),
   linear-gradient(to right,rgba(0,0,0,.45) 0%,transparent 15%,transparent 85%,rgba(0,0,0,.45) 100%)}
 .bc-window{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:86%;max-width:340px;height:72px;border-radius:6px;box-shadow:0 0 0 9999px rgba(0,0,0,.48);z-index:3}
-.bc-corner{position:absolute;width:20px;height:20px;border-color:#e8b4a0;border-style:solid}
+.bc-corner{position:absolute;width:20px;height:20px;border-color:#9fd4a1;border-style:solid}
 .bc-corner.tl{top:-1px;left:-1px;border-width:3px 0 0 3px;border-radius:5px 0 0 0}
 .bc-corner.tr{top:-1px;right:-1px;border-width:3px 3px 0 0;border-radius:0 5px 0 0}
 .bc-corner.bl{bottom:-1px;left:-1px;border-width:0 0 3px 3px;border-radius:0 0 0 5px}
 .bc-corner.br{bottom:-1px;right:-1px;border-width:0 3px 3px 0;border-radius:0 0 5px 0}
-.bc-laser{position:absolute;left:4px;right:4px;height:2px;background:linear-gradient(90deg,transparent 0%,#e8b4a0 20%,#e8b4a0 80%,transparent 100%);border-radius:2px;animation:bcScan 1.6s ease-in-out infinite;top:10px;z-index:4}
+.bc-laser{position:absolute;left:4px;right:4px;height:2px;background:linear-gradient(90deg,transparent 0%,#9fd4a1 20%,#9fd4a1 80%,transparent 100%);border-radius:2px;animation:bcScan 1.6s ease-in-out infinite;top:10px;z-index:4}
 @keyframes bcScan{0%{top:10px;opacity:1}48%{opacity:1}50%{top:calc(100% - 12px);opacity:.6}98%{opacity:.6}100%{top:10px;opacity:1}}
 .bc-win-label{position:absolute;bottom:-22px;left:0;right:0;text-align:center;font-size:12px;font-weight:600;color:rgba(255,255,255,.8);letter-spacing:1px;text-transform:uppercase;z-index:5}
 .bc-flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:9;transition:opacity .05s}
@@ -142,7 +142,7 @@ thead tr{background:#eef1f5}
 th{padding:9px 10px;text-align:center;font-family:'Syne',sans-serif;font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.7px;border-bottom:2px solid var(--border)}
 td{padding:8px 10px;text-align:center;border-bottom:1px solid #eef1fb;vertical-align:middle}
 tbody tr:last-child td{border-bottom:none}
-.tfoot-row{background:#f6e4dc}
+.tfoot-row{background:#e8f3e6}
 .tfoot-row td{font-family:'Syne',sans-serif;font-weight:700;font-size:13px;color:var(--navy);border-top:2px solid var(--border)}
 td input[type="number"],td input[type="text"]{width:68px;padding:5px 6px;font-size:12px;border:1.5px solid var(--border);border-radius:5px;background:#fff;text-align:center}
 .item-badge{display:inline-flex;align-items:center;background:var(--blue);color:#fff;border-radius:20px;padding:1px 9px;font-size:12px;font-weight:700;margin-left:7px}
@@ -197,7 +197,7 @@ td input[type="number"],td input[type="text"]{width:68px;padding:5px 6px;font-si
 
 /* ════ SCAN MODE BADGE ════ */
 .scan-mode-badge{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;border-radius:20px;padding:3px 10px;margin-bottom:8px;letter-spacing:.5px}
-.scan-mode-badge.qr{background:rgba(28,61,158,.08);border:1px solid rgba(28,61,158,.2);color:var(--blue)}
+.scan-mode-badge.qr{background:#eef6ec;border:1px solid #d5e8d2;color:#2f6b33}
 .scan-mode-badge.bc{background:rgba(196,47,23,.08);border:1px solid rgba(196,47,23,.25);color:#8c1e0c}
 
 /* ════ ADD ITEM BOX ════ */
@@ -385,7 +385,7 @@ body.confirm-mode #cacheBar,body.confirm-mode #menuBtn{display:none!important}
 
     <div id="bcBox">
       <div class="bc-hdr">
-        <span><div class="pulse-dot" style="background:#a5665a"></div>Barcode Scanner Active</span>
+        <span><div class="pulse-dot" style="background:#4f8b52"></div>Barcode Scanner Active</span>
         <button id="closeBc" onclick="closeBCScanner()">×</button>
       </div>
       <div class="bc-video-wrap">
@@ -1131,13 +1131,13 @@ function refreshSummary(){
   Object.values(items).forEach(i=>{tq+=Number(i.qty)||0;tm+=(Number(i.qty)||0)*(Number(i.mrp)||0);});
   document.getElementById("summaryBox").innerHTML=`
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:4px">
-      <div style="background:#f8f1ed;border-radius:10px;padding:10px;border:1px solid #eadbd2"><div style="font-size:12px;color:var(--muted);font-weight:600;margin-bottom:3px">Challan</div><div style="font-weight:700;font-size:13px">${ch}</div></div>
-      <div style="background:#f8f1ed;border-radius:10px;padding:10px;border:1px solid #eadbd2"><div style="font-size:12px;color:var(--muted);font-weight:600;margin-bottom:3px">Date</div><div style="font-weight:700;font-size:13px">${fmtDate(dt)}</div></div>
-      <div style="background:#f8f1ed;border-radius:10px;padding:10px;border:1px solid #eadbd2"><div style="font-size:12px;color:var(--muted);font-weight:600;margin-bottom:3px">SO</div><div style="font-weight:700;font-size:13px">${so}</div></div>
-      <div style="background:#f8f1ed;border-radius:10px;padding:10px;border:1px solid #eadbd2"><div style="font-size:12px;color:var(--muted);font-weight:600;margin-bottom:3px">Dealer</div><div style="font-weight:700;font-size:13px">${dn}</div></div>
+      <div style="background:#f3f8f2;border-radius:10px;padding:10px;border:1px solid #e1ebdf"><div style="font-size:12px;color:var(--muted);font-weight:600;margin-bottom:3px">Challan</div><div style="font-weight:700;font-size:13px">${ch}</div></div>
+      <div style="background:#f3f8f2;border-radius:10px;padding:10px;border:1px solid #e1ebdf"><div style="font-size:12px;color:var(--muted);font-weight:600;margin-bottom:3px">Date</div><div style="font-weight:700;font-size:13px">${fmtDate(dt)}</div></div>
+      <div style="background:#f3f8f2;border-radius:10px;padding:10px;border:1px solid #e1ebdf"><div style="font-size:12px;color:var(--muted);font-weight:600;margin-bottom:3px">SO</div><div style="font-weight:700;font-size:13px">${so}</div></div>
+      <div style="background:#f3f8f2;border-radius:10px;padding:10px;border:1px solid #e1ebdf"><div style="font-size:12px;color:var(--muted);font-weight:600;margin-bottom:3px">Dealer</div><div style="font-weight:700;font-size:13px">${dn}</div></div>
     </div>
-    ${lastBillNo!==""?`<div style="background:linear-gradient(90deg,#f6e4dc,#fbf1ec);border-radius:8px;padding:10px 12px;display:flex;justify-content:space-between;align-items:center;margin-top:6px;border:1px solid #f0d6ca"><span style="font-size:12px;color:#8a4f44;font-weight:600">Delivery Number</span><span style="font-family:'DM Sans',sans-serif;font-weight:800;font-size:15px;color:var(--navy)">${lastBillNo}</span></div>`:""}
-    <div style="background:#f6e4dc;border-radius:8px;padding:10px 12px;display:flex;justify-content:space-between;align-items:center;margin-top:6px;border:1px solid #f0d6ca">
+    ${lastBillNo!==""?`<div style="background:linear-gradient(90deg,#e8f3e6,#f1f7ef);border-radius:8px;padding:10px 12px;display:flex;justify-content:space-between;align-items:center;margin-top:6px;border:1px solid #d5e8d2"><span style="font-size:12px;color:#477f4a;font-weight:600">Delivery Number</span><span style="font-family:'DM Sans',sans-serif;font-weight:800;font-size:15px;color:var(--navy)">${lastBillNo}</span></div>`:""}
+    <div style="background:#e8f3e6;border-radius:8px;padding:10px 12px;display:flex;justify-content:space-between;align-items:center;margin-top:6px;border:1px solid #d5e8d2">
       <span style="font-family:'DM Sans',sans-serif;font-weight:700;font-size:12px;color:var(--navy)">${Object.keys(items).length} variants</span>
       <span style="font-family:'DM Sans',sans-serif;font-weight:700;font-size:13px;color:var(--navy)">Qty: ${tq} &nbsp;|&nbsp; ₹${tm.toLocaleString("en-IN")}</span>
     </div>`;
@@ -1299,42 +1299,42 @@ function downloadBill(matchedItems){
     let rows="";
     pageItems.forEach(i=>{
       const q=Number(i.qty)||0, m=Number(i.mrp)||0, lt=q*m;
-      rows+=`<tr><td style="padding:8px 10px;border-bottom:1px solid #efe3dc;text-align:left;font-size:13px">${i.variant}</td><td style="padding:8px 10px;border-bottom:1px solid #efe3dc;text-align:center;font-size:13px">${q}</td><td style="padding:8px 10px;border-bottom:1px solid #efe3dc;text-align:right;font-size:13px">₹${m}</td><td style="padding:8px 10px;border-bottom:1px solid #efe3dc;text-align:right;font-size:13px">₹${lt.toLocaleString("en-IN")}</td></tr>`;
+      rows+=`<tr><td style="padding:8px 10px;border-bottom:1px solid #e3ece1;text-align:left;font-size:13px">${i.variant}</td><td style="padding:8px 10px;border-bottom:1px solid #e3ece1;text-align:center;font-size:13px">${q}</td><td style="padding:8px 10px;border-bottom:1px solid #e3ece1;text-align:right;font-size:13px">₹${m}</td><td style="padding:8px 10px;border-bottom:1px solid #e3ece1;text-align:right;font-size:13px">₹${lt.toLocaleString("en-IN")}</td></tr>`;
     });
     const isLast=(pageIndex===totalPages-1);
     const pageBadge=(totalPages>1)?`<div style="background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:4px 12px;font-size:11px;font-weight:700;color:#fff;white-space:nowrap">Page ${pageIndex+1} of ${totalPages}</div>`:"";
     const pageFoot=(totalPages>1)?` &nbsp;•&nbsp; Page ${pageIndex+1} of ${totalPages}`:"";
     return `<div style="font-family:'DM Sans',Arial,sans-serif;background:#fff;padding:28px;width:540px">
-    <div style="background:linear-gradient(135deg,#2b1f1d 0%,#3d2c29 60%,#57403a 100%);padding:18px 20px;border-radius:16px;margin:0 0 18px;display:flex;align-items:center;gap:14px">
-      <img src="../icons/ad-logo-rose.png" alt="" style="width:48px;height:48px;flex-shrink:0;display:block">
-      <div style="flex:1"><div class="ak-serif" style="font-family:'Crimson Text',Georgia,serif;font-size:27px;font-weight:700;color:#ffffff;letter-spacing:.03em;line-height:1.05">AKAI DISTRIBUTORS</div><div style="font-size:13px;color:#f0c9b6;margin-top:4px;font-weight:600">Approval Challan</div></div>
+    <div style="background:linear-gradient(135deg,#477f4a 0%,#4f8b52 55%,#6aa86b 100%);padding:18px 20px;border-radius:16px;margin:0 0 18px;display:flex;align-items:center;gap:14px">
+      <img src="../icons/ad-logo-white.png" alt="" style="width:48px;height:48px;flex-shrink:0;display:block">
+      <div style="flex:1"><div style="font-family:'DM Sans',Arial,sans-serif;font-size:23px;font-weight:800;color:#ffffff;letter-spacing:.02em;line-height:1.1">AKAI DISTRIBUTORS</div><div style="font-size:13px;color:#dff0dc;margin-top:4px;font-weight:600">Approval Challan</div></div>
       ${pageBadge}
     </div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px">
-      <div style="background:#f8f1ed;border-radius:10px;padding:10px;border:1px solid #eadbd2"><div style="font-size:10px;color:#77625d;font-weight:600;letter-spacing:0;margin-bottom:3px">Challan No.</div><div style="font-weight:700;font-size:13px">${ch}</div></div>
-      <div style="background:#f8f1ed;border-radius:10px;padding:10px;border:1px solid #eadbd2"><div style="font-size:10px;color:#77625d;font-weight:600;letter-spacing:0;margin-bottom:3px">Date &amp; Time</div><div style="font-weight:700;font-size:13px">${fmtDate(dt)} <span style="font-size:10px;color:#77625d">${time}</span></div></div>
-      <div style="background:#f8f1ed;border-radius:10px;padding:10px;border:1px solid #eadbd2"><div style="font-size:10px;color:#77625d;font-weight:600;letter-spacing:0;margin-bottom:3px">Sales Officer</div><div style="font-weight:700;font-size:13px">${so}</div></div>
-      <div style="background:#f8f1ed;border-radius:10px;padding:10px;border:1px solid #eadbd2"><div style="font-size:10px;color:#77625d;font-weight:600;letter-spacing:0;margin-bottom:3px">Dealer</div><div style="font-weight:700;font-size:13px">${dn}</div></div>
+      <div style="background:#f3f8f2;border-radius:10px;padding:10px;border:1px solid #e1ebdf"><div style="font-size:10px;color:#646a66;font-weight:600;letter-spacing:0;margin-bottom:3px">Challan No.</div><div style="font-weight:700;font-size:13px">${ch}</div></div>
+      <div style="background:#f3f8f2;border-radius:10px;padding:10px;border:1px solid #e1ebdf"><div style="font-size:10px;color:#646a66;font-weight:600;letter-spacing:0;margin-bottom:3px">Date &amp; Time</div><div style="font-weight:700;font-size:13px">${fmtDate(dt)} <span style="font-size:10px;color:#646a66">${time}</span></div></div>
+      <div style="background:#f3f8f2;border-radius:10px;padding:10px;border:1px solid #e1ebdf"><div style="font-size:10px;color:#646a66;font-weight:600;letter-spacing:0;margin-bottom:3px">Sales Officer</div><div style="font-weight:700;font-size:13px">${so}</div></div>
+      <div style="background:#f3f8f2;border-radius:10px;padding:10px;border:1px solid #e1ebdf"><div style="font-size:10px;color:#646a66;font-weight:600;letter-spacing:0;margin-bottom:3px">Dealer</div><div style="font-weight:700;font-size:13px">${dn}</div></div>
     </div>
-    ${billNoSnap!==""?`<div style="background:linear-gradient(90deg,#f6e4dc,#fbf1ec);border-radius:7px;padding:10px 12px;border:1px solid #f0d6ca;margin-bottom:16px;display:flex;justify-content:space-between;align-items:center"><div style="font-size:10px;color:#8a4f44;font-weight:600;letter-spacing:0">Delivery Number</div><div style="font-weight:800;font-size:15px;color:#2b1f1d">${billNoSnap}</div></div>`:""}
-    <table style="width:100%;border-collapse:collapse;border:1px solid #efe3dc;border-radius:8px;overflow:hidden">
-      <thead><tr style="background:#f8f1ed">
-        <th style="padding:9px 10px;text-align:left;font-size:10px;color:#77625d;font-weight:600;letter-spacing:0;text-transform:none;border-bottom:2px solid #e4d2c7">Variant</th>
-        <th style="padding:9px 10px;text-align:center;font-size:10px;color:#77625d;font-weight:600;letter-spacing:0;text-transform:none;border-bottom:2px solid #e4d2c7">Qty</th>
-        <th style="padding:9px 10px;text-align:right;font-size:10px;color:#77625d;font-weight:600;letter-spacing:0;text-transform:none;border-bottom:2px solid #e4d2c7">MRP</th>
-        <th style="padding:9px 10px;text-align:right;font-size:10px;color:#77625d;font-weight:600;letter-spacing:0;text-transform:none;border-bottom:2px solid #e4d2c7">Total</th>
+    ${billNoSnap!==""?`<div style="background:linear-gradient(90deg,#e8f3e6,#f1f7ef);border-radius:7px;padding:10px 12px;border:1px solid #d5e8d2;margin-bottom:16px;display:flex;justify-content:space-between;align-items:center"><div style="font-size:10px;color:#477f4a;font-weight:600;letter-spacing:0">Delivery Number</div><div style="font-weight:800;font-size:15px;color:#2d2f2e">${billNoSnap}</div></div>`:""}
+    <table style="width:100%;border-collapse:collapse;border:1px solid #e3ece1;border-radius:8px;overflow:hidden">
+      <thead><tr style="background:#f3f8f2">
+        <th style="padding:9px 10px;text-align:left;font-size:10px;color:#646a66;font-weight:600;letter-spacing:0;text-transform:none;border-bottom:2px solid #d6e3d3">Variant</th>
+        <th style="padding:9px 10px;text-align:center;font-size:10px;color:#646a66;font-weight:600;letter-spacing:0;text-transform:none;border-bottom:2px solid #d6e3d3">Qty</th>
+        <th style="padding:9px 10px;text-align:right;font-size:10px;color:#646a66;font-weight:600;letter-spacing:0;text-transform:none;border-bottom:2px solid #d6e3d3">MRP</th>
+        <th style="padding:9px 10px;text-align:right;font-size:10px;color:#646a66;font-weight:600;letter-spacing:0;text-transform:none;border-bottom:2px solid #d6e3d3">Total</th>
       </tr></thead>
       <tbody>${rows}</tbody>
-      <tfoot><tr style="background:#f6e4dc">
+      <tfoot><tr style="background:#e8f3e6">
         <td style="padding:9px 10px;font-weight:800;font-size:13px">Total</td>
         <td style="padding:9px 10px;text-align:center;font-weight:800;font-size:13px">${tq}</td>
         <td style="padding:9px 10px;text-align:right;font-weight:800;font-size:13px">₹${tm.toLocaleString("en-IN")}</td>
         <td style="padding:9px 10px;text-align:right;font-weight:800;font-size:13px">₹${tt.toLocaleString("en-IN")}</td>
       </tr></tfoot>
     </table>
-    ${(isLast && photoSnap)?`<div style="margin-top:14px;text-align:center"><div style="font-size:10px;color:#77625d;font-weight:600;letter-spacing:0;margin-bottom:5px">${typeSnap==="sign"?"Signature":"Confirmation Photo"}</div><img src="${photoSnap}" style="max-width:${typeSnap==="sign"?"220":"140"}px;border-radius:7px;border:2px solid #2e7a58"></div>`:""}
-    <div style="margin-top:14px;text-align:center;font-size:9px;color:#77625d">AKAI Distributors — Approval Challan${pageFoot}</div>
-    <div style="margin-top:8px;text-align:center;font-size:10px;color:#5b4945;font-weight:700">Disclaimer: data is entered manually and mistakes may occur</div>
+    ${(isLast && photoSnap)?`<div style="margin-top:14px;text-align:center"><div style="font-size:10px;color:#646a66;font-weight:600;letter-spacing:0;margin-bottom:5px">${typeSnap==="sign"?"Signature":"Confirmation Photo"}</div><img src="${photoSnap}" style="max-width:${typeSnap==="sign"?"220":"140"}px;border-radius:7px;border:2px solid #2e7a58"></div>`:""}
+    <div style="margin-top:14px;text-align:center;font-size:9px;color:#646a66">AKAI Distributors — Approval Challan${pageFoot}</div>
+    <div style="margin-top:8px;text-align:center;font-size:10px;color:#555b57;font-weight:700">Disclaimer: data is entered manually and mistakes may occur</div>
   </div>`;
   }
 
@@ -1568,7 +1568,7 @@ function cfBillTotals(b){
 }
 function cfRenderResult(){
   const d = cfData;
-  const box = (label,val)=>`<div style="background:#f8f1ed;border-radius:10px;padding:10px;border:1px solid #eadbd2"><div style="font-size:12px;color:var(--muted);font-weight:600;margin-bottom:3px">${label}</div><div style="font-weight:700;font-size:13px">${cfEsc(val)||"—"}</div></div>`;
+  const box = (label,val)=>`<div style="background:#f3f8f2;border-radius:10px;padding:10px;border:1px solid #e1ebdf"><div style="font-size:12px;color:var(--muted);font-weight:600;margin-bottom:3px">${label}</div><div style="font-weight:700;font-size:13px">${cfEsc(val)||"—"}</div></div>`;
   document.getElementById("cfSummary").innerHTML = `
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
       ${box("Challan No.", d.challan)}
@@ -1761,9 +1761,9 @@ function cfDownload(){
 
   function pageHtml(job){
     const {b,t,pg,pi,total}=job;
-    const td='padding:8px 10px;border-bottom:1px solid #efe3dc;font-size:13px';
-    const th='padding:9px 10px;font-size:10px;color:#77625d;font-weight:600;letter-spacing:0;text-transform:none;border-bottom:2px solid #e4d2c7';
-    const info=(l,v)=>`<div style="background:#f8f1ed;border-radius:10px;padding:10px;border:1px solid #eadbd2"><div style="font-size:10px;color:#77625d;font-weight:600;letter-spacing:0;margin-bottom:3px">${l}</div><div style="font-weight:700;font-size:13px">${v}</div></div>`;
+    const td='padding:8px 10px;border-bottom:1px solid #e3ece1;font-size:13px';
+    const th='padding:9px 10px;font-size:10px;color:#646a66;font-weight:600;letter-spacing:0;text-transform:none;border-bottom:2px solid #d6e3d3';
+    const info=(l,v)=>`<div style="background:#f3f8f2;border-radius:10px;padding:10px;border:1px solid #e1ebdf"><div style="font-size:10px;color:#646a66;font-weight:600;letter-spacing:0;margin-bottom:3px">${l}</div><div style="font-weight:700;font-size:13px">${v}</div></div>`;
     let rows="";
     pg.forEach(i=>{
       const q=Number(i.qty)||0, m=Number(i.mrp)||0;
@@ -1773,33 +1773,33 @@ function cfDownload(){
     const badge=(total>1)?`<div style="background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:4px 12px;font-size:11px;font-weight:700;color:#fff;white-space:nowrap">Page ${pi+1} of ${total}</div>`:"";
     const foot=(total>1)?` &nbsp;•&nbsp; Page ${pi+1} of ${total}`:"";
     return `<div style="font-family:'DM Sans',Arial,sans-serif;background:#fff;padding:28px;width:540px">
-    <div style="background:linear-gradient(135deg,#2b1f1d 0%,#3d2c29 60%,#57403a 100%);padding:18px 20px;border-radius:16px;margin:0 0 18px;display:flex;align-items:center;gap:14px">
-      <img src="../icons/ad-logo-rose.png" alt="" style="width:48px;height:48px;flex-shrink:0;display:block">
-      <div style="flex:1"><div class="ak-serif" style="font-family:'Crimson Text',Georgia,serif;font-size:27px;font-weight:700;color:#ffffff;letter-spacing:.03em;line-height:1.05">AKAI DISTRIBUTORS</div><div style="font-size:13px;color:#f0c9b6;margin-top:4px;font-weight:600">Approval Challan</div></div>
+    <div style="background:linear-gradient(135deg,#477f4a 0%,#4f8b52 55%,#6aa86b 100%);padding:18px 20px;border-radius:16px;margin:0 0 18px;display:flex;align-items:center;gap:14px">
+      <img src="../icons/ad-logo-white.png" alt="" style="width:48px;height:48px;flex-shrink:0;display:block">
+      <div style="flex:1"><div style="font-family:'DM Sans',Arial,sans-serif;font-size:23px;font-weight:800;color:#ffffff;letter-spacing:.02em;line-height:1.1">AKAI DISTRIBUTORS</div><div style="font-size:13px;color:#dff0dc;margin-top:4px;font-weight:600">Approval Challan</div></div>
       ${badge}
     </div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px">
       ${info("Challan No.", cfEsc(ch))}
-      ${info("Date &amp; Time", (cfEsc(b.date)||"—")+` <span style="font-size:10px;color:#77625d">${time}</span>`)}
+      ${info("Date &amp; Time", (cfEsc(b.date)||"—")+` <span style="font-size:10px;color:#646a66">${time}</span>`)}
       ${info("Sales Officer", cfEsc(so)||"—")}
       ${info("Dealer", cfEsc(b.dealer)||"—")}
     </div>
-    ${b.bill!==""?`<div style="background:linear-gradient(90deg,#f6e4dc,#fbf1ec);border-radius:7px;padding:10px 12px;border:1px solid #f0d6ca;margin-bottom:16px;display:flex;justify-content:space-between;align-items:center"><div style="font-size:10px;color:#8a4f44;font-weight:600;letter-spacing:0">Delivery Number</div><div style="font-weight:800;font-size:15px;color:#0d1b3e">${cfEsc(b.bill)}</div></div>`:""}
-    <table style="width:100%;border-collapse:collapse;border:1px solid #efe3dc;border-radius:8px;overflow:hidden">
-      <thead><tr style="background:#f8f1ed">
+    ${b.bill!==""?`<div style="background:linear-gradient(90deg,#e8f3e6,#f1f7ef);border-radius:7px;padding:10px 12px;border:1px solid #d5e8d2;margin-bottom:16px;display:flex;justify-content:space-between;align-items:center"><div style="font-size:10px;color:#477f4a;font-weight:600;letter-spacing:0">Delivery Number</div><div style="font-weight:800;font-size:15px;color:#0d1b3e">${cfEsc(b.bill)}</div></div>`:""}
+    <table style="width:100%;border-collapse:collapse;border:1px solid #e3ece1;border-radius:8px;overflow:hidden">
+      <thead><tr style="background:#f3f8f2">
         <th style="${th};text-align:left">Variant</th><th style="${th};text-align:center">Qty</th><th style="${th};text-align:right">MRP</th><th style="${th};text-align:right">Total</th>
       </tr></thead>
       <tbody>${rows}</tbody>
-      <tfoot><tr style="background:#f6e4dc">
+      <tfoot><tr style="background:#e8f3e6">
         <td style="padding:9px 10px;font-weight:800;font-size:13px">Total</td>
         <td style="padding:9px 10px;text-align:center;font-weight:800;font-size:13px">${t.tq}</td>
         <td style="padding:9px 10px;text-align:right;font-weight:800;font-size:13px">₹${t.tm.toLocaleString("en-IN")}</td>
         <td style="padding:9px 10px;text-align:right;font-weight:800;font-size:13px">₹${t.tt.toLocaleString("en-IN")}</td>
       </tr></tfoot>
     </table>
-    ${(isLast && photoSnap)?`<div style="margin-top:14px;text-align:center"><div style="font-size:10px;color:#77625d;font-weight:600;letter-spacing:0;margin-bottom:5px">${photoLabel}</div><img src="${photoSnap}" style="max-width:${typeSnap==="sign"?"220":"140"}px;border-radius:7px;border:2px solid #2e7a58"></div>`:""}
-    <div style="margin-top:14px;text-align:center;font-size:9px;color:#77625d">AKAI Distributors — Approval Challan${foot}</div>
-    <div style="margin-top:8px;text-align:center;font-size:10px;color:#5b4945;font-weight:700">Disclaimer: data is entered manually and mistakes may occur</div>
+    ${(isLast && photoSnap)?`<div style="margin-top:14px;text-align:center"><div style="font-size:10px;color:#646a66;font-weight:600;letter-spacing:0;margin-bottom:5px">${photoLabel}</div><img src="${photoSnap}" style="max-width:${typeSnap==="sign"?"220":"140"}px;border-radius:7px;border:2px solid #2e7a58"></div>`:""}
+    <div style="margin-top:14px;text-align:center;font-size:9px;color:#646a66">AKAI Distributors — Approval Challan${foot}</div>
+    <div style="margin-top:8px;text-align:center;font-size:10px;color:#555b57;font-weight:700">Disclaimer: data is entered manually and mistakes may occur</div>
   </div>`;
   }
 

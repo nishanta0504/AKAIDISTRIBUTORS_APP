@@ -8,8 +8,8 @@ var LIBS = "akai-libs-v2";
 var SHELL_FILES = [
   "./", "index.html", "config.js", "manifest.webmanifest",
   "admin.html", "core/store.js", "core/akai-core.js", "core/ui.js", "core/ui.css", "core/motion.js", "core/theme.css",
-  "fonts/DMSans-var.woff", "fonts/CrimsonText-Bold.woff",
-  "icons/watch.webp", "icons/ad-logo.png", "icons/ad-logo-rose.png",
+  "fonts/DMSans-var.woff",
+  "icons/watch-poster.webp", "icons/ad-logo.png", "icons/ad-logo-white.png",
   "modules/challan.html", "modules/order.html", "modules/match.html",
   "modules/office.html", "modules/dealer.html", "modules/labels.html",
   "icons/icon-192.png", "icons/icon-512.png", "icons/maskable-512.png", "icons/apple-touch-icon.png"
@@ -61,6 +61,8 @@ self.addEventListener("fetch", function (e) {
   var req = e.request;
   if (req.method !== "GET") return;
   var url = new URL(req.url);
+  // Video: leave it to the browser (it needs range requests); offline, the still picture shows instead.
+  if (/\.mp4$/i.test(url.pathname)) return;
 
   // App files: answer from the device at once, refresh in the background.
   if (url.origin === self.location.origin) {

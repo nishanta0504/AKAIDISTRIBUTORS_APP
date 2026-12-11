@@ -113,7 +113,7 @@
   function accountSession(r, codeHashHex) {
     var p = r.profile || {}, work = String(p.work || "dealer").toLowerCase(), role = WORK_ROLE[work] || "dealer";
     return { name: p.name || "User", role: role, work: work, phone: p.phone || "", theirCode: p.theirCode || "", sheetName: p.sheetName || "",
-             dealerCode: (role === "dealer" || role === "sales") ? (p.theirCode || "") : "", modules: null,
+             dealerCode: role === "dealer" ? (p.theirCode || "") : "", modules: null,
              token: r.token || "", hash: codeHashHex || "", source: "account", at: Date.now(), checked: Date.now() };
   }
   var NET_MSG = "Could not reach the sheet. Check the internet and try again.";
@@ -272,21 +272,7 @@
       setTimeout(function () { try { VIEWS[MODULE](SECTION && SECTION.view); } catch (e) {} }, 0);
     });
   }
-  /* Fill in the signed-in salesman's or ABM's own name where a section asks for it. */
-  function normName(x) { return String(x || "").trim().toUpperCase().replace(/\s+/g, " "); }
-  function soSelect(s) {
-    if (s.role !== "sales" || !s.sheetName) return;
-    var want = normName(s.sheetName);
-    setInterval(function () {                        // also refills after the page clears the form
-      var sel = document.getElementById("dealer");
-      if (!sel || sel.value) return;
-      for (var i = 0; i < sel.options.length; i++) {
-        if (sel.options[i].value && normName(sel.options[i].value) === want) {
-          sel.value = sel.options[i].value; sel.dispatchEvent(new Event("change", { bubbles: true })); return;
-        }
-      }
-    }, 600);
-  }
+  /* Fill in the signed-in ABM's own name where ABM target asks for it (dealers get their code in My target). */
   function fillSearch(inputId, fnName, value) {
     var inp = document.getElementById(inputId);
     if (!inp || !value || typeof window[fnName] !== "function") return;
@@ -294,10 +280,7 @@
     try { window[fnName](); } catch (e) {}
   }
   var PREFILL = {
-    challan: function (v, s) { if (v !== "confirm") soSelect(s); },
-    order: function (v, s) { soSelect(s); },
     office: function (v, s) {
-      if (v === "tva" && s.role === "sales") fillSearch("tvaInput", "manualSearchTVA", s.sheetName);
       if (v === "abm" && s.role === "abm") fillSearch("abmInput", "manualSearchABM", s.sheetName);
     }
   };

@@ -11,10 +11,10 @@
 self.AKAI_CONFIG = {
 
   APP_NAME: "AKAI DISTRIBUTORS",
-  VERSION:  "4.0.0",
+  VERSION:  "5.0.0",
 
-  /* The watch on the opening and sign-in screens is icons/watch.webp. To use another photo, replace that
-     file with a PNG or WebP that has a transparent background (about 1100 x 1200 px) and raise VERSION. */
+  /* The watch animation on the opening and sign-in screens is icons/watch-loop.mp4 (6-second loop, 720 x 720),
+     with icons/watch-poster.webp as its still picture. */
 
   /* ---------- 1. GOOGLE SHEET LINKS (Apps Script /exec links) ----------
      One link per Google Sheet. The same links your old websites used,
@@ -30,7 +30,7 @@ self.AKAI_CONFIG = {
     /* The AKAI Hub sheet (apps-script/AKAI_Hub.gs). Needed for the Admin
        console to save for everyone, for access codes kept in a sheet, and
        for the Backup tab. This one link can only be changed here. */
-    HUB: "https://script.google.com/macros/s/AKfycbx9374maRuHW2lBmP9DVyNqxhrMy0lpK1ruClogTlGyOt2co-PNOb5hYULfABExRPEdkA/exec"
+    HUB: ""
   },
 
   /* ---------- 2. SHEET NAMES shown in the Admin console ---------- */

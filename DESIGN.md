@@ -1,388 +1,367 @@
 ---
-name: AKAI Distributors
-description: AKAI Distributors' own work app, rose-gold metal and espresso ink on a warm cream field
+name: AKAI DISTRIBUTORS
+description: One installable work app for AKAI Distributors' dealers, office, sales officers and warehouse, on a soft sage field with white cards and one green.
 colors:
-  rose: "#a5665a"
-  rose-button: "#a06257"
-  rose-button-mid: "#925449"
-  rose-button-base: "#7f463c"
-  rose-deep: "#8a4f44"
-  rose-darkest: "#6e3c33"
-  rose-light: "#dcae9c"
-  rose-pale: "#f0d6ca"
-  rose-glint: "#f0c9b6"
-  blush: "#f6e4dc"
-  espresso: "#2b1f1d"
-  espresso-2: "#3d2c29"
-  espresso-lift: "#45332f"
-  cream: "#f5ede7"
-  cream-2: "#ecdfd6"
-  cream-3: "#e4d2c7"
-  paper: "#fffaf7"
-  plate: "#ffffff"
-  soft: "#f8f1ed"
-  ink: "#2b1f1d"
-  ink-2: "#5b4945"
-  ink-3: "#77625d"
-  line-plate: "#eadbd2"
-  hairline-strong: "#d9c5ba"
-  field-edge: "#a38b84"
-  placeholder: "#7d6863"
+  leaf-green: "#477f4a"
+  leaf-green-hover: "#417646"
+  leaf-green-bright: "#4f8b52"
+  sprout-green: "#6aa86b"
+  leaf-green-deep: "#2f6b33"
+  green-mist: "#a9cfa9"
+  pale-leaf: "#dcecd9"
+  mint-wash: "#eef6ec"
+  sage-field: "#e6eee5"
+  white-card: "#ffffff"
+  soft-row: "#f3f8f2"
+  leaf-line: "#e1ebdf"
+  field-edge: "#869783"
+  graphite: "#2d2f2e"
+  graphite-hover: "#3f4441"
+  ink-soft: "#555b57"
+  ink-muted: "#646a66"
   ok: "#276b4d"
-  ok-tint: "#dcefe5"
+  ok-wash: "#dcefe5"
   wait: "#85510a"
-  wait-tint: "#f7e8cf"
+  wait-wash: "#f7e8cf"
   bad: "#ab3b30"
-  bad-tint: "#f7dcd8"
-  group-sales: "#a5665a"
-  group-match: "#9a7434"
-  group-service: "#3f7a5c"
-  group-perf: "#7a5066"
-  group-tools: "#4a3a36"
+  bad-wash: "#f7dcd8"
+  lamp-on: "#3fa06a"
+  lamp-wait: "#d18e24"
+  lamp-off: "#cf4b3f"
+  group-sales: "#3f7f45"
+  group-sales-wash: "#e7f2e5"
+  group-match: "#67771f"
+  group-match-wash: "#eff2df"
+  group-service: "#2f7d72"
+  group-service-wash: "#e1f1ee"
+  group-perf: "#7d4f9a"
+  group-perf-wash: "#f1e8f6"
+  group-tools: "#b0473d"
+  group-tools-wash: "#f8e7e5"
 typography:
   display:
-    fontFamily: "Crimson Text, Georgia, Times New Roman, serif"
-    fontSize: "clamp(50px, 5.4vw, 72px)"
-    fontWeight: 700
-    lineHeight: 0.95
-    letterSpacing: "0.01em"
-  headline:
-    fontFamily: "Crimson Text, Georgia, Times New Roman, serif"
-    fontSize: "clamp(40px, 5vw, 66px)"
-    fontWeight: 700
-    lineHeight: 1.02
-    letterSpacing: "-0.01em"
-  title-lg:
-    fontFamily: "Crimson Text, Georgia, Times New Roman, serif"
-    fontSize: "32px"
-    fontWeight: 700
-    lineHeight: 1.1
-    letterSpacing: "-0.01em"
-  title:
-    fontFamily: "Crimson Text, Georgia, Times New Roman, serif"
-    fontSize: "24px"
-    fontWeight: 700
-    lineHeight: 1.1
-    letterSpacing: "-0.005em"
-  title-sm:
-    fontFamily: "Crimson Text, Georgia, Times New Roman, serif"
-    fontSize: "22px"
+    fontFamily: "DM Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif"
+    fontSize: "28px"
     fontWeight: 700
     lineHeight: 1.15
-  body-lg:
+    letterSpacing: "-0.01em"
+  headline:
+    fontFamily: "DM Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif"
+    fontSize: "clamp(26px, 3.2vw, 34px)"
+    fontWeight: 700
+    lineHeight: 1.15
+    letterSpacing: "-0.015em"
+  figure:
+    fontFamily: "DM Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif"
+    fontSize: "30px"
+    fontWeight: 700
+    lineHeight: 1.15
+    letterSpacing: "-0.01em"
+    fontFeature: "tnum"
+  title:
     fontFamily: "DM Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif"
     fontSize: "17px"
-    fontWeight: 500
-    lineHeight: 1.5
+    fontWeight: 700
+    lineHeight: 1.25
   body:
     fontFamily: "DM Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif"
     fontSize: "15px"
     fontWeight: 400
     lineHeight: 1.5
-  input:
-    fontFamily: "DM Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif"
-    fontSize: "16px"
-    fontWeight: 400
-    lineHeight: 1.45
-  button:
-    fontFamily: "DM Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif"
-    fontSize: "15px"
-    fontWeight: 600
-    lineHeight: 1
   label:
     fontFamily: "DM Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif"
     fontSize: "13.5px"
     fontWeight: 600
-    lineHeight: 1.4
-    letterSpacing: "0em"
+    lineHeight: 1.35
+  bill-title:
+    fontFamily: "DM Sans, Arial, sans-serif"
+    fontSize: "23px"
+    fontWeight: 800
+    lineHeight: 1.1
+    letterSpacing: "0.02em"
 rounded:
-  sm: "10px"
-  orb: "13px"
-  md: "14px"
-  lg: "20px"
+  sm: "12px"
+  control: "14px"
+  md: "16px"
+  tile: "18px"
+  card: "20px"
   plate: "22px"
-  tile: "24px"
-  card: "28px"
+  sheet: "28px"
+  signin: "36px"
   pill: "999px"
 spacing:
   xs: "4px"
   sm: "8px"
   md: "12px"
   lg: "16px"
-  xl: "20px"
-  2xl: "24px"
-  block: "40px"
+  xl: "22px"
+  block: "30px"
 components:
   button-primary:
-    backgroundColor: "{colors.rose-button}"
-    textColor: "{colors.plate}"
-    typography: "{typography.button}"
-    rounded: "{rounded.pill}"
+    backgroundColor: "{colors.leaf-green}"
+    textColor: "{colors.white-card}"
+    typography: "{typography.label}"
+    rounded: "{rounded.control}"
     padding: "0 20px"
     height: "46px"
-  button-secondary:
-    backgroundColor: "{colors.espresso}"
-    textColor: "{colors.plate}"
-    typography: "{typography.button}"
-    rounded: "{rounded.pill}"
+  button-primary-hover:
+    backgroundColor: "{colors.leaf-green-hover}"
+  button-soft:
+    backgroundColor: "{colors.pale-leaf}"
+    textColor: "{colors.leaf-green-deep}"
+    rounded: "{rounded.control}"
     padding: "0 20px"
     height: "46px"
+  button-dark:
+    backgroundColor: "{colors.graphite}"
+    textColor: "{colors.white-card}"
+    rounded: "{rounded.control}"
+    padding: "0 20px"
+    height: "46px"
+  button-dark-hover:
+    backgroundColor: "{colors.graphite-hover}"
   button-quiet:
-    backgroundColor: "{colors.plate}"
-    textColor: "{colors.ink}"
-    typography: "{typography.button}"
-    rounded: "{rounded.pill}"
+    backgroundColor: "{colors.white-card}"
+    textColor: "{colors.graphite}"
+    rounded: "{rounded.control}"
     padding: "0 20px"
     height: "46px"
-  button-danger:
-    backgroundColor: "{colors.plate}"
-    textColor: "{colors.bad}"
-    typography: "{typography.button}"
+  button-small:
+    rounded: "{rounded.sm}"
+    padding: "0 14px"
+    height: "38px"
+  button-round-go:
+    backgroundColor: "{colors.sprout-green}"
+    textColor: "{colors.white-card}"
     rounded: "{rounded.pill}"
-    padding: "0 20px"
-    height: "46px"
+    size: "58px"
   input:
-    backgroundColor: "{colors.plate}"
-    textColor: "{colors.ink}"
-    typography: "{typography.input}"
-    rounded: "{rounded.md}"
+    backgroundColor: "{colors.white-card}"
+    textColor: "{colors.graphite}"
+    rounded: "{rounded.control}"
     padding: "10px 16px"
     height: "50px"
-  chip:
-    backgroundColor: "{colors.plate}"
-    textColor: "{colors.ink-2}"
-    typography: "{typography.label}"
-    rounded: "{rounded.pill}"
-    padding: "0 12px"
-    height: "32px"
-  role-chip:
-    backgroundColor: "{colors.espresso}"
-    textColor: "{colors.plate}"
-    rounded: "{rounded.pill}"
-    padding: "0 14px"
-    height: "34px"
-  nav-tab-active:
-    backgroundColor: "{colors.espresso}"
-    textColor: "{colors.plate}"
-    rounded: "{rounded.pill}"
-    padding: "0 16px"
-    height: "40px"
-  section-tile:
-    backgroundColor: "{colors.paper}"
-    textColor: "{colors.ink}"
-    typography: "{typography.title}"
+  icon-square:
+    backgroundColor: "{colors.group-sales-wash}"
+    textColor: "{colors.group-sales}"
+    rounded: "{rounded.control}"
+    size: "44px"
+  list-row:
+    backgroundColor: "{colors.white-card}"
+    textColor: "{colors.graphite}"
     rounded: "{rounded.tile}"
-    padding: "20px 20px 18px"
-  section-plate:
-    backgroundColor: "{colors.plate}"
-    textColor: "{colors.ink}"
+    padding: "14px 16px"
+    height: "76px"
+  status-card:
+    backgroundColor: "{colors.leaf-green-bright}"
+    textColor: "{colors.white-card}"
     rounded: "{rounded.plate}"
-    padding: "22px"
-  lookup-plate:
-    backgroundColor: "{colors.blush}"
-    textColor: "{colors.ink}"
-    rounded: "{rounded.tile}"
-  summary-plate:
-    backgroundColor: "{colors.espresso}"
-    textColor: "{colors.plate}"
-    rounded: "{rounded.tile}"
-  sign-in-card:
-    backgroundColor: "{colors.paper}"
-    textColor: "{colors.ink}"
-    rounded: "{rounded.card}"
-    padding: "30px 28px 24px"
-  bill-header:
-    backgroundColor: "{colors.espresso}"
-    textColor: "{colors.plate}"
-    rounded: "{rounded.md}"
-    padding: "18px 20px"
+    padding: "20px 22px"
+  signin-card:
+    backgroundColor: "{colors.white-card}"
+    textColor: "{colors.graphite}"
+    rounded: "{rounded.signin}"
+    padding: "22px 26px 26px"
+  segmented-tab-on:
+    backgroundColor: "{colors.white-card}"
+    textColor: "{colors.leaf-green-deep}"
+    rounded: "{rounded.sm}"
+    height: "40px"
+  nav-item-active:
+    backgroundColor: "{colors.pale-leaf}"
+    textColor: "{colors.leaf-green-deep}"
+    rounded: "{rounded.sm}"
+    height: "40px"
+  tabbar:
+    backgroundColor: "{colors.white-card}"
+    textColor: "{colors.ink-muted}"
+    height: "70px"
+  role-chip:
+    backgroundColor: "{colors.mint-wash}"
+    textColor: "{colors.leaf-green-deep}"
+    rounded: "{rounded.sm}"
+    height: "34px"
 ---
 
-# Design System: AKAI Distributors
+# Design System: AKAI DISTRIBUTORS
 
 ## Overview
 
-**Creative North Star: "The Rose-Gold Watch on Cream"**
+**Creative North Star: "The Green Clock-In"**
 
-The whole system is taken from one object: the user's own black ceramic watch with rose-gold markers. Its three materials become the three roles. A warm cream field is the paper everything sits on. Espresso, the near-black of the ceramic, is the ink and the strong secondary surface. Rose gold, the metal of the markers, is the single accent: one main action per screen, and a polished gradient kept for the AD mark and a few thin lines of metal. The type pairs a high-contrast serif (Crimson Text) for names and headings with a clean sans (DM Sans) for everything people read and type, after a reference page the user supplied.
+AKAI Hub looks like a calm attendance app: a light sage page, white rounded cards floating on it, one green that means "do this" or "all is well", and small coloured line icons sitting in soft squares. It is a work tool for people standing in shops, warehouses and on the road, so everything is big, rounded and readable at arm's length, and nothing on screen competes with the next action. The reference the owner chose is a soft-green, Dribbble-style attendance UI; the build follows it with a sign-in card, a greeting header, a green status card, list rows with chevrons and a bottom tab bar on phones.
 
-There are two registers. The opening and the sign-in are a small showroom: the watch turns slowly in 3D inside two rose-gold orbit rings, a band of light passes over the ceramic, a soft shadow breathes on the floor, and the wordmark rises letter by letter beneath it. A small version of the same watch sits in the home hero. Everything after that is a work tool. Sections are flat, calm white plates on cream. Buttons are tactile pills. Nothing animates while a stock check is running. The pearl spheres that decorate the field around the opening and home are hidden once a section opens.
+The one moment of atmosphere is the sign-in card. A 6-second flat illustration of a black ceramic watch with rose-gold markers and a green second hand turns gently on a light green floor; the brand name, the tag "Authorised dealer" and a round green arrow sit under it for a 2-second opening, then the form slides open beneath the card. After that the app is still: white cards, green actions, plain sentence-case words.
 
-The visual world replaced an earlier night-navy glass with amber light. That world is retired, and none of its colours carry over as tokens.
+The earlier rose gold and cream look was rejected by the owner and replaced in full. Some CSS variable names from it survive as aliases (`--rose`, `--rose-d`, `--rose-dd`, `--rose-l`, `--rose-ll`, `--blush`, `--espresso`, `--amber`, `--yellow`, `--enamel`, `--blue`, `--serif` and others in `core/ui.css`; `--rs`, `--rsd`, `--rsl`, `--rsll`, `--es`, `--cr` in `core/theme.css`). Every one of them now resolves to the green system or to DM Sans. They are kept so older section code keeps working, not as a second palette.
 
 **Key Characteristics:**
-- Warm cream field (light), espresso ink, rose gold as the one accent.
-- Crimson Text 700 for display only; DM Sans for all reading and input.
-- Sentence case everywhere; no all-caps tracked labels.
-- 3D and spectacle only on the opening/sign-in stage and the home hero art; sections stay flat.
-- Pill buttons, generous radii (14px fields, 20–28px cards), soft warm shadows.
-- The watch photo and the AD monogram are the only images. No generated imagery.
+- Light sage page, white cards with large soft radii (18 to 36px) and low green-tinted shadows.
+- One green for the main action and the healthy status; a pale green for the second action.
+- Coloured 1.6px line icons on pale squares of the same hue, one hue per section group.
+- List rows with a chevron, a status card in green with a pale button, a bottom tab bar on phones.
+- DM Sans only, self-hosted, sentence case for every label.
+- One ambient motion: the watch film on the sign-in card.
 
 ## Colors
 
-A warm, low-chroma palette: cream and espresso carry almost everything, with rose gold appearing where a decision is made.
+A cool sage-and-white field carrying one leaf green, with five muted group hues used only inside icon squares.
 
 ### Primary
-- **Rose Gold** (rose): the accent of action. The focus ring, the input caret and focus border, count badges and the scanner pulse dot.
-- **Rose Button** (rose-button, rose-button-mid, rose-button-base): the fill of the one primary button on a screen, a three-stop vertical gradient that also fills the active step number and the labels page's main button, with a rose-button-base border. It is a shade darker than rose so white labels clear 4.5:1 at the lightest stop (4.8:1).
-- **Deep Rose** (rose-deep): rose used as text on cream or white: links, the "DISTRIBUTORS" line of the wordmark, the greeting above the user's name, the active phone tab, accented values. 5.5:1 on cream.
-- **Darkest Rose** (rose-darkest): text on blush notes and tags.
-- **Light Rose** (rose-light) and **Pale Rose** (rose-pale): borders of rose-tinted plates, the total-row rule, the selection highlight.
-- **Rose Glint** (rose-glint): rose text on espresso: the bill subtitle, summary labels, item badges, toast icons. 10.4:1 on espresso.
-- **Blush** (blush): tinted surfaces: the sign-in solo tag, admin notes, total rows, hovered list options, the lookup plate's lower stop.
+- **Leaf Green** (`leaf-green`): the fill of every main button (Continue, Sign in, Install, Save) on the hub, the admin console and the section pages, and the active step number. White text on it passes AA (4.77:1). Hover darkens to **Leaf Green Hover**.
+- **Bright Leaf** (`leaf-green-bright`): the focus ring, the caret, the input focus border with its 16% halo, links, the active phone tab and the start of the status-card gradient (to `#467f4a`). Use it for small marks and fills, not for body-size text on white (4.08:1).
+- **Sprout Green** (`sprout-green`): the light end of green gradients: the round arrow on the sign-in card, the avatar gradient and the bill header gradient.
+- **Deep Leaf** (`leaf-green-deep`): text and icons on pale green: soft buttons, the active nav item, the active segmented tab, role chips, badges.
 
 ### Secondary
-- **Espresso** (espresso): the strong secondary. The secondary button (gradient from espresso-lift to espresso), the active top-nav and admin-nav pill, the role chip, toasts, the update bar, the admin save bar, the SO summary plate, table heads on the TVA sheets, and the header band of every downloaded bill. **Espresso 2** and **Espresso Lift** are its lighter gradient stops.
+- **Pale Leaf** (`pale-leaf`): the soft secondary button and the selected row in the rail, the section switcher and the top nav. On section pages the soft secondary is the near value `#e3f1e1`.
+- **Green Mist** (`green-mist`) and **Mint Wash** (`mint-wash`): light borders on green-tinted totals and the background of role chips, the one-code tag and the eye button hover.
 
 ### Tertiary
-- **Group finishes** (group-sales, group-match, group-service, group-perf, group-tools): each section group has its own glossy orb finish, a two-stop gradient plus a solid key colour: rose gold for sales, antique brass for matching, sage green for service, mauve for performance, espresso for tools. They appear only on the small section orbs (tiles, rail, sheets, role chip, admin section rows), never as surface or text colours.
+Group hues, each a line colour plus a wash of the same hue, used only together inside an icon square: **Sales** green (`group-sales` on `group-sales-wash`), **Match** olive (`group-match` on `group-match-wash`), **Service** teal (`group-service` on `group-service-wash`), **Performance** purple (`group-perf` on `group-perf-wash`), **Tools** red (`group-tools` on `group-tools-wash`). Home rows in the rail use a neutral pair (`#555b57` on `#eef1ee`). The admin console repeats the same five pairs for its section headers.
 
 ### Neutral
-- **Cream** (cream): the page field behind every screen, hub and sections alike, warmed by blush radial light (#f9e2d8) in the top corner. **Cream 2** is the segmented-control track; **Cream 3** is a deeper field step.
-- **Paper** (paper): the sign-in card, sheets and tiles (tiles run paper to #fbf3ee).
-- **Plate** (plate): white. Section forms, tables, inputs, quiet buttons.
-- **Soft** (soft): table heads, the bill's info boxes, dealer strips, admin matrix heads.
-- **Ink** (ink, same value as espresso), **Ink 2** (secondary text, 7.3:1 on cream), **Ink 3** (hints, captions, placeholders' darker kin, 4.9:1 on cream).
-- **Plate Line** (line-plate): borders of white plates and table rules. Translucent espresso lines (11% and 18%) divide glass surfaces.
-- **Field Edge** (field-edge): the 1.5px stroke of every text field, select and search box, hub and sections alike. 3.2:1 on white, so the edge of a field stays visible in daylight.
-- **Strong Hairline** (hairline-strong): card and table hairlines, step circles and the outlined quiet buttons on section pages. Never a field edge.
-- **Placeholder** (placeholder): placeholder text in every field, 5.2:1 on white.
-- **Status**: ok / wait / bad with matching tints, used for lamps, pills, toasts and error text only. Each ink clears 4.5:1 on its own tint (ok 5.3:1, wait 5.5:1).
+- **Sage Field** (`sage-field`): the page behind every screen on the hub, admin console and section pages.
+- **White Card** (`white-card`): cards, list rows, sheets, rail, section header bar, tab bar, inputs.
+- **Soft Row** (`soft-row`): table heads, info boxes, hover on rows, the admin matrix head. The sign-in inputs rest on `#f7faf6` and turn white on focus.
+- **Leaf Line** (`leaf-line`): borders inside cards and tables. Hairlines elsewhere are `rgba(30,40,32,.09)` and `.16`.
+- **Field Edge** (`field-edge`): the 1.5px border of every input and select (3.1:1 against white).
+- **Graphite** (`graphite`): body text, the dark button, toasts, the update bar and the admin save bar. **Ink Soft** (`ink-soft`) for labels and secondary text; **Ink Muted** (`ink-muted`) for captions and hints (4.67:1 on sage, 5.53:1 on white).
+- **Status**: OK (`ok` on `ok-wash`), Waiting (`wait` on `wait-wash`), Problem (`bad` on `bad-wash`). Status lamps are 10px dots with a 3px halo of their own colour at 16%: `lamp-on`, `lamp-wait`, `lamp-off`.
 
 ### Named Rules
-**The One Rose Rule.** Rose gold is the one main action on a screen. Everything else that needs weight is espresso; everything else is a white or glass pill. If two rose buttons sit side by side, one of them is wrong.
+**The One Green Rule.** Each screen has one filled green action at a time. The sign-in card shows the round green arrow, then, once it is gone, one green Continue or Sign in. Home spends its green on the status card, so the card's own button is pale white-green and the only filled green button is Install. Secondary actions are pale green, white with a hairline, or graphite.
 
-**The Metal Is Not Paint Rule.** The polished rose-gold gradient (the metal ramp) is used only for the AD monogram, the 3D orbit rings and the thin line under the wordmark. It never fills text, buttons or surfaces.
-
-**The Group Colour Rule.** Group finishes live on orbs only. A section's identity is its orb; its page is cream and white like every other.
+**The Alias Rule.** `--rose…`, `--blush`, `--espresso`, `--amber`, `--yellow`, `--enamel`, `--blue` and `--serif` are old names. They hold green, graphite or DM Sans values; new code uses `--green…`, `--ink…` and `--font`.
 
 ## Typography
 
-**Display Font:** Crimson Text, Bold 700 only (with Georgia, Times New Roman)
-**Body Font:** DM Sans variable, 300–800 (with system-ui, -apple-system, Segoe UI, Roboto)
+**Display Font:** DM Sans (self-hosted variable WOFF, weights 300 to 800, with system-ui fallback)
+**Body Font:** DM Sans
+**Label/Mono Font:** DM Sans; the admin console uses the system monospace only for raw script and link text.
 
-**Character:** A high-contrast, bookish serif for the names of things, set beside a clean geometric sans for the work itself. The serif gives the app its jeweller's-catalogue voice; the sans keeps every field, table and button plain and fast to read on a cheap phone in sunlight.
-
-Both faces are self-hosted from /fonts and kept in the offline cache: Crimson Text Bold as one subset WOFF and DM Sans as one variable WOFF, each with its OFL licence. Only the 700 weight of the serif ships; every serif role, including the small `.serif` helper, is 700. Nothing is fetched from a font CDN.
+**Character:** One clean geometric sans for everything. Hierarchy comes from weight (400 body, 600 labels and buttons, 700 titles, 800 only on printed bills) and size, never from a second family or from capitals.
 
 ### Hierarchy
-- **Display** (700, clamp 50–72px, line-height 0.95): the "AKAI" wordmark line on the sign-in screen. During the opening it grows to clamp 56–104px. The "DISTRIBUTORS" line beneath it is clamp 24–33px, tracked 0.09em, in deep rose.
-- **Headline** (700, clamp 40–66px, line-height 1.02, balanced wrap): the signed-in person's name on home.
-- **Title large** (700, 26–32px): the sign-in card title (32px), sheet titles and the account name (26px), admin page titles (40px desktop, 26px phone), section-page lookup headings (clamp 28–38px).
-- **Title** (700, 24px, 20px on phones): section tile titles, the section bar name (23px), the hub brand name (21px).
-- **Title small** (700, 22px): notice card heads, the get-app card, admin box heads, section-page card titles.
-- **Body large** (500, 17px): the sign-in tagline and greeting (600).
-- **Body** (400, 15px, line-height 1.5): everything people read. Secondary text 14–14.5px in ink-2 or ink-3.
-- **Input** (400, 16px): every text field, so phones never zoom on focus. The access-code field is 17px, 600, tracked 0.12em.
-- **Button** (600, 15px; 14px small).
-- **Label** (600, 13–14px, sentence case, no tracking): field labels, chips, group headings in the rail and sheets.
+- **Display** (700, 28px, 1.15, -0.01em): the brand name on the sign-in card; it steps down to 24px once the form opens. The admin page titles use 700 at 40px (26px on phones).
+- **Headline** (700, clamp(26px, 3.2vw, 34px), 1.15): the person's name under the greeting on home.
+- **Figure** (700, 30px, tabular numerals): the time of last sync on the status card (26px on phones). Admin stat figures use 700 at 46px.
+- **Title** (700, 15.5 to 21px): list-row names (15.5px), block headings (17px), card titles on section pages (18px), form headings (21px), sheet titles (20px).
+- **Body** (400, 15px, 1.5): running text; leads 14.5px in Ink Soft.
+- **Label** (600, 13.5px): field labels, chips, nav items, tabs (12px in the tab bar), captions 12.5 to 13px in Ink Muted.
+- **Bill title** (800, 23px, 0.02em): "AKAI DISTRIBUTORS" in white on the green bill header, with the document name under it in 600 13px.
 
 ### Named Rules
-**The Serif Names Things Rule.** Crimson Text is for display only: the wordmark, the greeting name, block headings, tile titles, card and sheet titles, and the "AKAI DISTRIBUTORS" title on bills. It never sets a field, a label, a table cell or a button. DM Sans sets everything people read and type.
+**The Sentence Case Rule.** Every label, heading, table head, tab and button is in sentence case with normal letter spacing. The section skin removes the original pages' capitals and tracking (`text-transform:none`, `letter-spacing:0`). Capitals are kept only for the company name as a wordmark and for typed codes (access codes, dealer codes), which are data.
 
-**The Sentence Case Rule.** Labels, table heads, section captions and buttons are sentence case with no letter-spacing. The older section pages' all-caps tracked labels are overridden by the theme layer to sentence case. The brand name "AKAI DISTRIBUTORS" in the wordmark and bill title is the one capitalised line, because it is the company's name, not a label.
+**The One Family Rule.** DM Sans is the only face, in the hub, the admin console, the section pages and the downloaded bills. `--serif` and `--akai-serif` point to it.
 
 ## Layout
 
-The hub is a single centred column (max 1200px home, 1280px bars) with fluid side padding (clamp 14–28px). Home stacks: the hero (greeting and name beside the small watch art), then blocks separated by 40px, each opened by a serif heading with a quiet count beside it. Section tiles sit in an auto-fill grid of min 264px with 16px gaps; the notices are a two-column grid.
+The hub is a single centred column (max 1080px, padding clamp(20px, 3vw, 36px) top and clamp(16px, 3vw, 28px) sides). Home reads top to bottom: greeting row with avatar, green status card (22px below), "Your sections" list rows in an auto-fill grid (min 320px columns, 12px gap), recent rows, two notice cards side by side (one column under 760px), the get-the-app card. Blocks are separated by 30px; items inside a block by 12px.
 
-The sign-in is a two-column grid (the watch stage, then a 450px column with the wordmark and the card) inside a 1180px frame. During the two-second opening it collapses to one centred column with the watch over the name, then the watch and wordmark glide to their sign-in places.
+On computers (above 760px) a 66px top bar carries the AD roundel with the name, text tabs (labels drop under 900px), a network pill and the avatar with its status dot. Opening a section shows a 248px white rail of section rows on the left and a 60px white header bar over the section frame.
 
-A section opens full-height under the 70px top bar, with a 256px rail of sections on the left (224px under 1100px) and a 62px section bar over the section's frame. Section pages themselves keep a 680px centred column with 14px padding.
+On phones (760px and below) the top bar and rail go away; a 70px white bottom tab bar (Home, Sections, Sync, Admin, Account) takes over, with an icon over a 12px label, and the active tab in green. Sheets rise from the bottom with 28px top corners and a grab handle; on computers they are centred dialogs.
 
-**Phones (760px and below):** the top bar drops to 62px and loses its nav, network pill and account button; a 66px tab bar takes over at the bottom with safe-area padding. Tiles become two columns (one under 360px). The rail disappears and the section bar becomes the only header. Sheets dock to the bottom with a grab handle. On step two of sign-in the watch, the metal line and the tagline are hidden so the form fits one screen.
+The sign-in screen is one centred white card (max 440px) on the sage field. The film is 300px square at the opening, 190px when the form is open and 120px on step two; the form opens below it by height and opacity over 0.55s.
 
-Spacing runs on 4px steps in practice: 4, 8, 12, 16, 20, 24, with 40px between home blocks.
+The section pages sit in a 680px column with 14px side padding; the admin console is a 240px sticky side nav beside a content grid (max 1280px) that becomes one column under 980px.
 
 ## Elevation & Depth
 
-Depth is soft and warm: long, low-opacity shadows in a brown (74, 40, 30) rather than black, paired with a one-pixel white inner highlight on the top edge so surfaces read as lit cream rather than floating cards. Translucent "glass" bars and cards blur what is behind them on capable browsers and fall back to near-opaque cream on phones (no backdrop blur under 760px).
+Depth is soft and green-tinted: white surfaces lift off the sage field with long, low shadows; nothing has a hard edge or a dark drop. Borders are mostly absent on cards; hairlines separate rows inside them.
 
 ### Shadow Vocabulary
-- **Rest** (`0 22px 44px -26px rgba(74,40,30,.45), 0 2px 6px rgba(74,40,30,.08)`): every plate, glass card and tile at rest.
-- **Lifted** (`0 40px 80px -36px rgba(74,40,30,.55), 0 6px 16px rgba(74,40,30,.08)`): the sign-in card, sheets, the update bar, hovered tiles.
-- **Top highlight** (`inset 0 1px 0 rgba(255,255,255,.9)`): paired with both of the above.
-- **Rose button** (inner rose highlight, inner bottom shade, and a `0 14px 26px -14px rgba(110,60,51,.8)` drop): the main action has a metal-like weight of its own.
-
-### The 3D Stage
-The watch stage is the system's one piece of theatre. Two rose-gold rings (7px and a fainter inner one) are tilted 72 degrees and orbit at 16s and 22s. The watch floats and turns between about -14 and +12 degrees over 7s, follows the pointer slightly, and a light band passes across it every 5.5s, masked to the watch's own silhouette. A soft elliptical floor shadow narrows as the watch rises. The home hero repeats the stage at 210px with thinner rings and is hidden under 900px. Section tiles carry a gentle pointer tilt (up to about 7 and 9 degrees) with a light that follows the pointer, only on fine-pointer devices.
+- **Card** (`0 10px 30px -14px rgba(40,70,45,.22), 0 1px 3px rgba(40,70,45,.06)`): notice cards, the get-the-app card, general white panels.
+- **Raised** (`0 24px 60px -24px rgba(40,70,45,.35), 0 2px 8px rgba(40,70,45,.06)`): the sign-in card, sheets, the update bar.
+- **List row** (`0 8px 22px -14px rgba(40,70,45,.3), 0 1px 2px rgba(40,70,45,.05)`), lifting on hover to `0 14px 28px -16px rgba(40,70,45,.4)` with a 2px rise.
+- **Section plate** (`0 22px 44px -28px rgba(40,70,45,.5), 0 2px 6px rgba(40,70,45,.06)`): white cards on the section pages.
+- **Green glow** (`0 8px 18px -10px rgba(40,90,45,.75)`): under filled green buttons; the status card carries `0 18px 34px -20px rgba(40,90,45,.9)`.
+- **Tab bar** (`0 -10px 30px -18px rgba(40,70,45,.25)`): the phone tab bar, cast upward.
 
 ### Named Rules
-**The Showroom And Workshop Rule.** The 3D lives on the opening/sign-in watch stage and the home hero art. Sections stay flat and calm. The decorative pearls on the field are hidden once a section is open, and on phones.
-
-**The Reduced Motion Rule.** With reduced motion requested, every animation and transition is switched off, the opening shows its final frame, and tile tilt is never attached.
+**The White Cards On Sage Rule.** Content lives on white cards placed on the sage field; the field itself never carries content without a card, and cards are never set on white. Selected states are pale green fills, not stronger shadows.
 
 ## Shapes
 
-Round, soft and jewellery-like. Every button, chip, nav item, segmented control and pill is fully rounded (999px). Fields are 14px (16px on the sign-in screen). Plates step up with importance: 20px glass, 22px section plates, 24px tiles and lookup plates, 28px for the sign-in card and sheets (sheets lose their bottom corners when they dock on phones). Section orbs are rounded squares (13px at 42px, scaled down with the orb). Circles are reserved for the status lamps, avatar, round icon buttons, the pearls and the AD roundel.
-
-The AD monogram is drawn as a CSS mask filled with the metal ramp, so it can sit at any size on cream; on espresso it sits inside a round espresso roundel. On bills, where CSS masks do not survive the JPG render, the pre-filled rose-gold PNG is used instead.
+Everything is generously rounded and nothing is sharp. Radii grow with the size of the surface: 12px for small buttons, nav items and the rail's rows; 14px for buttons, inputs and icon squares; 16px for tables and menus; 18px for list rows and notice cards; 20 to 22px for cards and the status card; 28px for sheets; 36px for the sign-in card (30px on phones). Chips and badges are full pills; the avatar, the status dots, the lamps and the sign-in arrow are circles. Icons are drawn in a 24px box with 1.6px round-capped, round-joined strokes and no fill.
 
 ## Components
 
 ### Buttons
-Tactile pills with a metal-like weight.
-- **Shape:** fully rounded (999px), 46px tall (38px small), 20px side padding.
-- **Primary (rose):** white text on the rose-button vertical gradient, rose-button-base border, inner highlight and a warm drop shadow. One per screen: Sign in, Submit, Look up, Download, Load list.
-- **Secondary (espresso):** white on an espresso gradient. The strong second action, and the "primary" button class of the older section pages.
-- **Quiet:** ink on 75% white with an 18% espresso border; becomes solid white on hover.
-- **Danger:** bad-red text on white with a pale red border.
-- **Hover / Active:** primary brightens 6%, secondary 15%; every button presses 1px down and to 99% scale. Disabled is 55% opacity.
+Calm and solid, sized for thumbs.
+- **Shape:** rounded rectangle (14px), 46px high, 20px side padding, 600 15px label; the small size is 38px high with 12px corners.
+- **Primary:** Leaf Green fill, white label, green glow; hover to Leaf Green Hover. On section pages the main action is the same green as a soft vertical gradient (`#477f4a` to `#3a6c3f`) with an inner highlight.
+- **Soft:** Pale Leaf fill with Deep Leaf text, the second action (the section pages' "primary" class uses it).
+- **Dark:** Graphite fill, white text: the strong secondary, such as saving a new password.
+- **Quiet:** white with a 16% hairline, Graphite text, for back, reload, close and discard.
+- **Danger:** white with Problem red text and a pale red border.
+- **Press:** scale to 0.98 over 0.15s; disabled at 55% opacity.
+
+### Signature: Sign-in card
+A white card with 36px corners and the Raised shadow. Inside, a 24px-rounded square plays the watch film; under it the name (Display) and the tag "Authorised dealer" in Ink Muted; then a 58px round Sprout Green arrow for the 2-second opening. Pressing it, or the timer, hides the arrow and opens the form below by height. The form has a two-step flow: access code, then a role chip (an icon square at 24px on Mint Wash) with a back button, a two-option segmented control (Sign in / Create account) on `#eef3ed` whose active half is white with Deep Leaf text, and the fields.
+
+### Signature: Status card
+A green gradient card (`#4f8b52` to `#467f4a`, 22px corners) with a small white caption, the last-sync time as a 30px tabular figure, a status line, and one pale button (`rgba(255,255,255,.88)` fill, Deep Leaf text). It is the screen's green; nothing else on home competes with it except the Install button when the app is not yet installed.
+
+### Signature: List rows
+White rows, 76px minimum, 18px corners, 14px 16px padding: an icon square, a 15.5px bold name over a 13px Ink Muted line, and a Bright Leaf chevron at the right. Hover lifts 2px; press scales to 0.99. An "Open" pill (OK on OK Wash) marks a section already loaded.
+
+### Signature: Icon squares
+A 44px square with 14px corners, the group's wash as background and the group's colour as a 1.6px line icon. Smaller copies are 36px/11px in sheets and headers, 34px/10px in the rail and 24px/8px in the role chip.
 
 ### Chips
-- **Chip:** 32px pill, white, plate-line border, 13.5px 600 ink-2.
-- **Role chip:** 34px espresso pill with a 22px group orb, naming the role on sign-in step two.
-- **Status pills:** status colour on its own tint (the "open" tag, balance chips, scan-mode badge).
+- **Style:** full pill, 32px high, 600 13.5px, white with a Leaf Line border and Ink Soft text. Status chips use the status pairs; the role chip is a 12px-cornered Mint Wash chip with Deep Leaf text.
 
 ### Cards / Containers
-- **Section tile:** paper to warm-white gradient, 24px corners, white border, rest shadow, 52px group orb, serif title, a round arrow button top right. Lifts to the lifted shadow on hover.
-- **Glass card:** 78% paper with blur, 20px corners. Notices, status, get-app.
-- **Section plate:** solid white, 22px corners, plate-line border, 22px padding. Every form and result card on section pages.
-- **Lookup plate:** paper to blush gradient, 24px corners, holding the serif lookup heading on service and target pages (the heading hides when embedded in the hub, whose own bar names the section).
-- **Summary plate:** espresso gradient with a faint rose light in the corner, rose-glint labels and white figures.
+- **Corner Style:** 18px (notice and app cards), 20px (panels), 22px (section-page cards), 28px (sheets), 36px (sign-in).
+- **Background:** White Card on Sage Field; info boxes and table heads inside use Soft Row.
+- **Shadow Strategy:** see Elevation & Depth.
+- **Border:** none on cards; Leaf Line on tables, info boxes and dropdowns.
+- **Internal Padding:** 16 to 22px.
 
 ### Inputs / Fields
-- **Style:** white, 1.5px field-edge stroke, 14px corners (16px on sign-in), 50px tall, 16px text, placeholder in the placeholder colour. Labels above in 13.5px 600 ink-2, sentence case.
-- **Focus:** border turns rose with a 4px rose ring at 16–18% opacity.
-- **Error:** border turns bad-red with a pale red ring; the message sits below with an icon.
+- **Style:** white, 1.5px Field Edge border, 14px corners, 50 to 52px high, 16px text (no zoom on phones). Labels sit above in 600 13.5px Ink Soft.
+- **Focus:** border turns Bright Leaf with a 4px halo at 16%; the sign-in fields also turn from `#f7faf6` to white.
+- **Error:** Problem red border with a 4px red halo at 12%, and a red message with an icon below.
+- **Password fields** carry a 44px eye button inside the right edge.
 
 ### Navigation
-- **Top bar (desktop):** 70px translucent cream bar with the AD mark, serif brand name, a pill-shaped nav track whose active item is espresso, a network pill with a lamp, and the account pill with a rose avatar.
-- **Rail:** 256px list of sections grouped under small sentence-case headings; the active row is a white plate.
-- **Phone tab bar:** 66px glass bar at the bottom; the active tab is deep rose.
-- **Admin nav:** a white glass column whose active item is espresso.
+- **Top bar (computers):** 66px, white at 82% with a 16px blur, a hairline under it. Text tabs are 40px high, 12px corners, Ink Soft at rest, a `#f1f6f0` hover and Pale Leaf with Deep Leaf text when active. A red count badge marks waiting entries.
+- **Rail and section header:** white rail of 46px rows (icon square plus name), active in Pale Leaf; the section header shows the icon square and name, a quiet Back button, switch and reload icon buttons.
+- **Tab bar (phones):** 70px white bar with an upward shadow, five tabs of a 22px line icon over a 12px label; inactive grey, active Bright Leaf.
+- **Sheets:** white, 28px corners, scrim `rgba(30,40,32,.32)`; rows like the rail.
 
-### Status Lamp
-An 11px glossy sphere (green, amber or red radial gradient) with a 3px soft halo of its own colour. It is the only status indicator on the hub and section bar.
+### Section page skin
+The six section pages keep their own logic and markup and are re-skinned by `core/theme.css`: sage page, white 22px cards, green main buttons, Pale Leaf secondary buttons, Soft Row table heads, a solid Leaf Green head on the target tables, Pale Leaf total rows, and the sales-order summary as a green gradient card with frosted white cells. All capitals and tracking are removed.
 
-### Section Orb
-A rounded-square glossy chip in the group's two-stop gradient with a white specular highlight and inner shade. Sizes 22–52px. It is the only place a group's colour appears.
+### Bills (downloaded JPG challan, order slip, match report)
+A 540px white sheet in DM Sans. The header is a 16px-cornered green gradient (`#477f4a` to `#4f8b52` to `#6aa86b`, 135°) with the white AD monogram at 48px and the company name in 800 23px white, the document name under it in `#dff0dc`. Key facts sit in a two-column grid of Soft Row info boxes (10px corners, Leaf Line border, 10px Ink Muted caption over a 13px bold value).
 
-### Account Sheet
-A paper sheet with a 54px rose avatar, the serif name, a white key-value plate, a cream password box and two pill actions. Docks to the bottom on phones.
+### Motion
+State transitions are short (0.15 to 0.2s) on transform, colour and shadow, with `cubic-bezier(.2,.8,.2,1)` for presses and `cubic-bezier(.16,1,.3,1)` for lifts and the sign-in form opening (0.55s). Under reduced motion every animation and transition is switched off, the watch film is paused on its poster, and the opening waits 0.9s instead of 2s.
 
-### Bills (downloaded JPGs)
-The challan, the order slip and the match report share one layout on a white 540px page. An espresso gradient header holds the rose-gold AD logo and "AKAI DISTRIBUTORS" in Crimson Text 27px white, with the bill type below in sentence case in rose glint. Info boxes are soft cream with plate-line borders and sentence-case 10px labels. The challan, delivery and order number boxes and the total rows are blush with a pale-rose border and deep-rose labels. Table lines are #efe3dc under a soft-cream header row. A confirmation photo or signature has a 2px green frame. Fields and their order are fixed by the product; only the look is the system's.
+**The Quiet Motion Rule.** The only ambient motion in the app is the watch film on the sign-in card. Everything else moves only in answer to a touch or a state change; the scanner laser and spinners run only while scanning or working.
 
-### Scanner Overlay
-On the camera image in the challan and match pages, the scan-window corners and the moving laser line are a light rose-gold glint (#e8b4a0), bright enough to read over any picture. The "scanner active" pulse dot is rose.
+**The Soft Squares Rule.** Every section icon is a coloured line icon on a pale square of the same hue, from the five group pairs. No filled icons, no white icons on solid colour squares, no icon without its square in lists.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** keep one rose-gold primary per screen and make every other strong action espresso.
-- **Do** set names and headings in Crimson Text 700 and everything read or typed in DM Sans.
-- **Do** write every label, table head and button in sentence case with no letter-spacing.
-- **Do** put sections on cream with white plates, 14px fields and pill buttons, flat and still.
-- **Do** keep text inputs at 16px or larger so phones do not zoom.
-- **Do** use the warm brown shadow pair with the white top highlight, never a black or hard shadow.
-- **Do** use the watch photo and the AD monogram as the only imagery, and the group orb as a section's only colour.
-- **Do** respect reduced motion: the opening shows its final frame and nothing tilts.
+- **Do** keep one filled Leaf Green action per screen; make every other action Pale Leaf, white with a hairline, or Graphite.
+- **Do** place content on white cards with 18 to 36px corners on the Sage Field, with the green-tinted shadows listed above.
+- **Do** draw icons as 1.6px line icons in a 24px box and set section icons in a 44px, 14px-cornered square of their group's wash.
+- **Do** use DM Sans only, with weight for hierarchy and tabular numerals for times, counts and money.
+- **Do** write every label, heading, tab and button in sentence case.
+- **Do** use the status pairs (OK, Waiting, Problem) and the three lamps for connection and sync state.
+- **Do** keep the watch film's poster as the still for offline use and reduced motion, and leave the mp4 out of the service-worker cache.
+- **Do** use the AD monogram as the only mark: green on white, white on green.
 
 ### Don't:
-- **Don't** fill text, buttons or surfaces with the metal gradient; it belongs to the AD mark, the orbit rings and the line under the wordmark.
-- **Don't** set fields, labels, table cells or buttons in the serif.
-- **Don't** bring back all-caps tracked labels or eyebrow captions above headings.
-- **Don't** put 3D, orbit rings, tilt or pearls inside a section.
-- **Don't** reintroduce the retired navy, blue or amber colours.
-- **Don't** use generated imagery or Titan Company logos as decoration.
+- **Don't** bring back the rose gold, cream, blush or espresso look; the old variable names are aliases only.
+- **Don't** add a second filled green button beside the main action or beside the green status card.
+- **Don't** use all-capitals or tracked-out labels, eyebrows above headings, or a serif face.
+- **Don't** add ambient animation beyond the sign-in watch film: no looping backgrounds, shimmer, or decorative motion on home or the section pages.
+- **Don't** use Titan Company logos or trademarks as decoration, or generated imagery anywhere.
+- **Don't** set small text in Bright Leaf or white-on-Bright-Leaf at caption size; use Leaf Green or Deep Leaf where text must pass 4.5:1.
